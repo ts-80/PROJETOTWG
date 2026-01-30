@@ -1,0 +1,10 @@
+{"level":"error","message":"Erro ao conectar à câmera 172.32.10.192: Network timeout","timestamp":"2026-01-30T21:29:09.489Z"}
+{"level":"error","message":"Erro ao conectar câmera padrão: Network timeout","timestamp":"2026-01-30T21:29:09.490Z"}
+{"level":"error","message":"Erro ao conectar à câmera 172.32.10.192: Network timeout","timestamp":"2026-01-30T21:30:06.738Z"}
+{"level":"error","message":"Erro ao conectar câmera padrão: Network timeout","timestamp":"2026-01-30T21:30:06.739Z"}
+{"level":"error","message":"Erro ao conectar câmera padrão: ONVIF SOAP Fault: Sender not Authorized","timestamp":"2026-01-30T21:31:51.635Z"}
+{"level":"error","message":"Erro ao conectar câmera padrão: ONVIF SOAP Fault: Sender not Authorized","timestamp":"2026-01-30T21:35:39.200Z"}
+{"level":"error","message":"Erro ao conectar câmera padrão: ONVIF SOAP Fault: Sender not Authorized","timestamp":"2026-01-30T21:35:57.056Z"}
+{"level":"error","message":"Erro ao conectar câmera padrão: ONVIF SOAP Fault: Sender not Authorized","timestamp":"2026-01-30T21:39:00.753Z"}
+{"level":"error","message":"Erro ao conectar câmera padrão: ONVIF SOAP Fault: Sender not Authorized","timestamp":"2026-01-30T21:42:58.645Z"}
+{"level":"error","message":"Erro ao conectar câmera padrão: ONVIF SOAP Fault: Sender not Authorized","timestamp":"2026-01-30T21:44:04.120Z"}

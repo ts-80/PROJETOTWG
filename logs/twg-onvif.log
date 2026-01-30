@@ -1,0 +1,54 @@
+{"level":"info","message":"========================================","timestamp":"2026-01-30T21:50:09.997Z"}
+{"level":"info","message":"🚀 Servidor TWG ONVIF (Porta 6060)","timestamp":"2026-01-30T21:50:10.000Z"}
+{"level":"info","message":"📡 API: http://localhost:3000","timestamp":"2026-01-30T21:50:10.001Z"}
+{"level":"info","message":"🎯 Porta ONVIF: 6060","timestamp":"2026-01-30T21:50:10.001Z"}
+{"level":"info","message":"========================================","timestamp":"2026-01-30T21:50:10.001Z"}
+{"level":"info","message":"Conectando automaticamente: 172.32.10.192:6060","timestamp":"2026-01-30T21:50:12.013Z"}
+{"level":"info","message":"Conectando à câmera TWG: 172.32.10.192:6060","timestamp":"2026-01-30T21:50:12.014Z"}
+{"level":"error","message":"Erro ONVIF 172.32.10.192:6060: socket hang up","timestamp":"2026-01-30T21:50:12.030Z"}
+{"level":"error","message":"Conexão automática falhou: socket hang up","timestamp":"2026-01-30T21:50:12.032Z"}
+{"level":"info","message":"========================================","timestamp":"2026-01-30T21:51:13.177Z"}
+{"level":"info","message":"🚀 Servidor TWG ONVIF (Porta 6060)","timestamp":"2026-01-30T21:51:13.180Z"}
+{"level":"info","message":"📡 API: http://localhost:3000","timestamp":"2026-01-30T21:51:13.180Z"}
+{"level":"info","message":"🎯 Porta ONVIF: 6060","timestamp":"2026-01-30T21:51:13.181Z"}
+{"level":"info","message":"========================================","timestamp":"2026-01-30T21:51:13.181Z"}
+{"level":"info","message":"Conectando automaticamente: 172.32.10.192:80","timestamp":"2026-01-30T21:51:15.185Z"}
+{"level":"info","message":"Conectando à câmera TWG: 172.32.10.192:6060","timestamp":"2026-01-30T21:51:15.186Z"}
+{"level":"error","message":"Erro ONVIF 172.32.10.192:6060: socket hang up","timestamp":"2026-01-30T21:51:15.196Z"}
+{"level":"error","message":"Conexão automática falhou: socket hang up","timestamp":"2026-01-30T21:51:15.197Z"}
+{"level":"info","message":"========================================","timestamp":"2026-01-30T21:55:44.933Z"}
+{"level":"info","message":"🚀 Servidor TWG ONVIF (Porta 6060)","timestamp":"2026-01-30T21:55:44.936Z"}
+{"level":"info","message":"📡 API: http://localhost:3000","timestamp":"2026-01-30T21:55:44.937Z"}
+{"level":"info","message":"🎯 Porta ONVIF: 6060","timestamp":"2026-01-30T21:55:44.937Z"}
+{"level":"info","message":"========================================","timestamp":"2026-01-30T21:55:44.937Z"}
+{"level":"info","message":"Conectando automaticamente: 172.32.10.192:80","timestamp":"2026-01-30T21:55:46.947Z"}
+{"level":"info","message":"Conectando à câmera TWG: 172.32.10.192:6060","timestamp":"2026-01-30T21:55:46.947Z"}
+{"level":"error","message":"Erro ONVIF 172.32.10.192:6060: socket hang up","timestamp":"2026-01-30T21:55:46.958Z"}
+{"level":"error","message":"Conexão automática falhou: socket hang up","timestamp":"2026-01-30T21:55:46.959Z"}
+{"level":"info","message":"========================================","timestamp":"2026-01-30T21:56:47.360Z"}
+{"level":"info","message":"🚀 Servidor TWG ONVIF (Porta 80)","timestamp":"2026-01-30T21:56:47.364Z"}
+{"level":"info","message":"📡 API: http://localhost:3000","timestamp":"2026-01-30T21:56:47.364Z"}
+{"level":"info","message":"🎯 Porta ONVIF: 80","timestamp":"2026-01-30T21:56:47.364Z"}
+{"level":"info","message":"========================================","timestamp":"2026-01-30T21:56:47.365Z"}
+{"level":"info","message":"Conectando automaticamente: 172.32.10.192:80","timestamp":"2026-01-30T21:56:49.368Z"}
+{"level":"info","message":"Conectando à câmera TWG: 172.32.10.192:80","timestamp":"2026-01-30T21:56:49.369Z"}
+{"level":"info","message":"✅ Câmera TWG conectada: 172.32.10.192:80","timestamp":"2026-01-30T21:56:49.495Z"}
+{"level":"error","message":"Erro ao criar subscription: cameraData.subscription.pullMessages is not a function","timestamp":"2026-01-30T21:56:49.520Z"}
+{"level":"info","message":"Tentando método alternativo para eventos...","timestamp":"2026-01-30T21:56:49.520Z"}
+{"level":"info","message":"Event properties: {\"topicNamespaceLocation\":\"http://www.onvif.org/onvif/ver10/topics/topicns.xml\",\"fixedTopicSet\":true,\"topicSet\":{\"ruleEngine\":{\"$\":{\"wstop:topic\":false},\"cellMotionDetector\":{\"$\":{\"wstop:topic\":false},\"motion\":{\"$\":{\"wstop:topic\":true},\"messageDescription\":{\"$\":{\"IsProperty\":true},\"source\":{\"simpleItemDescription\":[{\"$\":{\"Name\":\"VideoSourceConfigurationToken\",\"Type\":\"tt:ReferenceToken\"}},{\"$\":{\"Name\":\"VideoAnalyticsConfigurationToken\",\"Type\":\"tt:ReferenceToken\"}},{\"$\":{\"Name\":\"Rule\",\"Type\":\"xs:string\"}}]},\"data\":{\"simpleItemDescription\":{\"$\":{\"Name\":\"IsMotion\",\"Type\":\"xs:boolean\"}}}}}}},\"device\":{\"$\":{\"wstop:topic\":false},\"trigger\":{\"$\":{\"wstop:topic\":false},\"digitalInput\":{\"$\":{\"wstop:topic\":true},\"messageDescription\":{\"$\":{\"IsProperty\":true},\"source\":{\"simpleItemDescription\":{\"$\":{\"Name\":\"InputToken\",\"Type\":\"tt:ReferenceToken\"}}},\"data\":{\"simpleItemDescription\":{\"$\":{\"Name\":\"LogicalState\",\"Type\":\"xs:boolean\"}}}}},\"relay\":{\"$\":{\"wstop:topic\":true},\"messageDescription\":{\"$\":{\"IsProperty\":true},\"source\":{\"simpleItemDescription\":{\"$\":{\"Name\":\"RelayToken\",\"Type\":\"tt:ReferenceToken\"}}},\"data\":{\"simpleItemDescription\":{\"$\":{\"Name\":\"LogicalState\",\"Type\":\"tt:RelayLogicalState\"}}}}}},\"hardwareFailure\":{\"$\":{\"wstop:topic\":false},\"storageFailure\":{\"$\":{\"wstop:topic\":true},\"messageDescription\":{\"$\":{\"IsProperty\":true},\"source\":{\"simpleItemDescription\":{\"$\":{\"Name\":\"Token\",\"Type\":\"tt:ReferenceToken\"}}},\"data\":{\"simpleItemDescription\":{\"$\":{\"Name\":\"Failed\",\"Type\":\"xs:boolean\"}}}}}}}},\"topicExpressionDialect\":[\"http://www.onvif.org/ver10/tev/topicExpression/ConcreteSet\",\"http://docs.oasis-open.org/wsnt/t-1/TopicExpression/ConcreteSet\",\"http://docs.oasis-open.org/wsn/t-1/TopicExpression/Concrete\"],\"messageContentFilterDialect\":\"http://www.onvif.org/ver10/tev/messageContentFilter/ItemFilter\",\"messageContentSchemaLocation\":\"http://www.onvif.org/onvif/ver10/schema/onvif.xsd\"}","timestamp":"2026-01-30T21:56:49.529Z"}
+{"level":"error","message":"Erro ao verificar inputs: cameraData.cam.getDigitalInputs is not a function","timestamp":"2026-01-30T21:56:51.544Z"}
+{"level":"error","message":"Erro ao verificar inputs: cameraData.cam.getDigitalInputs is not a function","timestamp":"2026-01-30T21:56:53.555Z"}
+{"level":"error","message":"Erro ao verificar inputs: cameraData.cam.getDigitalInputs is not a function","timestamp":"2026-01-30T21:56:55.567Z"}
+{"level":"error","message":"Erro ao verificar inputs: cameraData.cam.getDigitalInputs is not a function","timestamp":"2026-01-30T21:56:57.576Z"}
+{"level":"error","message":"Erro ao verificar inputs: cameraData.cam.getDigitalInputs is not a function","timestamp":"2026-01-30T21:56:59.583Z"}
+{"level":"error","message":"Erro ao verificar inputs: cameraData.cam.getDigitalInputs is not a function","timestamp":"2026-01-30T21:57:01.596Z"}
+{"level":"error","message":"Erro ao verificar inputs: cameraData.cam.getDigitalInputs is not a function","timestamp":"2026-01-30T21:57:03.608Z"}
+{"level":"error","message":"Erro ao verificar inputs: cameraData.cam.getDigitalInputs is not a function","timestamp":"2026-01-30T21:57:05.620Z"}
+{"level":"error","message":"Erro ao verificar inputs: cameraData.cam.getDigitalInputs is not a function","timestamp":"2026-01-30T21:57:07.630Z"}
+{"level":"error","message":"Erro ao verificar inputs: cameraData.cam.getDigitalInputs is not a function","timestamp":"2026-01-30T21:57:09.638Z"}
+{"level":"error","message":"Erro ao verificar inputs: cameraData.cam.getDigitalInputs is not a function","timestamp":"2026-01-30T21:57:11.643Z"}
+{"level":"error","message":"Erro ao verificar inputs: cameraData.cam.getDigitalInputs is not a function","timestamp":"2026-01-30T21:57:13.657Z"}
+{"level":"error","message":"Erro ao verificar inputs: cameraData.cam.getDigitalInputs is not a function","timestamp":"2026-01-30T21:57:15.665Z"}
+{"level":"error","message":"Erro ao verificar inputs: cameraData.cam.getDigitalInputs is not a function","timestamp":"2026-01-30T21:57:17.665Z"}
+{"level":"error","message":"Erro ao verificar inputs: cameraData.cam.getDigitalInputs is not a function","timestamp":"2026-01-30T21:57:19.678Z"}
+{"level":"error","message":"Erro ao verificar inputs: cameraData.cam.getDigitalInputs is not a function","timestamp":"2026-01-30T21:57:21.689Z"}

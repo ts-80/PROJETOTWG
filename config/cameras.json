@@ -1,0 +1,28 @@
+{
+  "cameras": [
+    {
+      "id": "34020000001310000010",
+      "hostname": "172.32.10.192",
+      "port": 80,
+      "username": "user1",
+      "password": "@vs356x.",
+      "name": "IPC",
+      "location": "Portão Principal",
+      "type": "twg",
+      "onvif": true,
+      "rtspPort": 554,
+      "streamProfile": "Profile_1",
+      "autoConnect": false,
+      "monitorEvents": true
+    }
+  ],
+  "settings": {
+    "autoDiscovery": true,
+    "discoveryInterval": 30000,
+    "eventPollingInterval": 1000,
+    "maxReconnectAttempts": 3,
+    "reconnectDelay": 5000,
+    "timeout": 10000,
+    "ffmpegPath": "C:/ffmpeg/bin/ffmpeg.exe"
+  }
+}
